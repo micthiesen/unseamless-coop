@@ -12,8 +12,8 @@ list_codex() {
   if [ -z "$ids" ]; then
     # Empty covers cache/jq missing, JSON not parsing, and nothing being
     # visibility=="list" -- all collapse to "no live list", so say that.
-    ids="$(printf '%s\n' gpt-5.5 gpt-5.4 gpt-5.4-mini)"
-    echo "  (no list from ~/.codex/models_cache.json; static fallback of 2026-07-03)"
+    ids="$(printf '%s\n' gpt-6-astra gpt-6-sol gpt-6-luna)"
+    echo "  (no list from ~/.codex/models_cache.json; static fallback of 2026-09-22)"
   fi
   awk '{print "  " $0}' <<<"$ids"
 }
